@@ -1,6 +1,6 @@
 {
- "code": 6,
- "name": "2.4.0",
- "notes": "Nuevo nombre y aviso de versiones nuevas dentro del juego.",
+ "code": 7,
+ "name": "2.5.0",
+ "notes": "Niveles guardián cada 25, 4 jefes y 6 enemigos nuevos, 7 estilos de juego y mejoras igualadas al nivel desde el inicio",
  "apk": "https://github.com/ramd3648/last-splash/raw/main/last-splash.apk"
 }
