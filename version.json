@@ -1,6 +1,6 @@
 {
- "code": 8,
- "name": "2.6.0",
- "notes": "Niveles de esquivar con obstáculos nuevos, jefes que aguantan de verdad y dificultad que se adapta a cómo juegas",
+ "code": 9,
+ "name": "2.7.0",
+ "notes": "Supervivencia renovada: premios gordos tras cada jefe, sin enemigos eternos y con golpes cada vez más fuertes",
  "apk": "https://github.com/ramd3648/last-splash/raw/main/last-splash.apk"
 }
