@@ -1,6 +1,6 @@
 {
- "code": 12,
- "name": "2.10.0",
- "notes": "El ataque del botón ahora rompe muros y cápsulas aunque vayas mal de daño",
+ "code": 13,
+ "name": "3.0.0",
+ "notes": "Tienda nueva: Pinceles de oro, trajes, sombreros, estelas y ayudas para la campaña",
  "apk": "https://github.com/ramd3648/last-splash/raw/main/last-splash.apk"
 }
