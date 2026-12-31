@@ -1,6 +1,6 @@
 {
- "code": 11,
- "name": "2.9.0",
- "notes": "Ahora ves qué pintura llevas y qué ganas o pierdes al coger otra. Y los jefes dobles atacan por turnos",
+ "code": 12,
+ "name": "2.10.0",
+ "notes": "El ataque del botón ahora rompe muros y cápsulas aunque vayas mal de daño",
  "apk": "https://github.com/ramd3648/last-splash/raw/main/last-splash.apk"
 }
