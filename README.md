@@ -1,6 +1,6 @@
 # Last Splash
 
-Juego para Android 7 o posterior. Versión 3.1.0.
+Juego para Android 7 o posterior. Versión 3.1.1.
 
 **[Descargar](https://github.com/ramd3648/last-splash/raw/main/last-splash.apk)**
 
